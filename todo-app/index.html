@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista de Tareas - Recupera Tu Bienestar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Mi Lista de Tareas</h1>
+            <p class="subtitle">Organiza tu día, recupera tu energía</p>
+        </header>
+
+        <main>
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        placeholder="Agregar una nueva tarea..." 
+                        aria-label="Campo para agregar nueva tarea"
+                    >
+                    <button id="addBtn" class="btn btn-primary" aria-label="Agregar tarea">
+                        Agregar
+                    </button>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="stat-item">
+                    <span class="stat-label">Total</span>
+                    <span class="stat-number" id="totalCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Completadas</span>
+                    <span class="stat-number completed" id="completedCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Pendientes</span>
+                    <span class="stat-number pending" id="pendingCount">0</span>
+                </div>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <button class="filter-btn active" data-filter="all" aria-label="Ver todas las tareas">Todas</button>
+                <button class="filter-btn" data-filter="pending" aria-label="Ver tareas pendientes">Pendientes</button>
+                <button class="filter-btn" data-filter="completed" aria-label="Ver tareas completadas">Completadas</button>
+            </section>
+
+            <!-- Tasks List -->
+            <section class="tasks-section">
+                <ul id="taskList" class="task-list" role="list"></ul>
+                <div id="emptyState" class="empty-state">
+                    <p>📭 No hay tareas aquí</p>
+                    <small>¡Agrega una para comenzar!</small>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <section class="action-section">
+                <button id="clearCompletedBtn" class="btn btn-secondary" aria-label="Limpiar tareas completadas">
+                    Limpiar Completadas
+                </button>
+                <button id="deleteAllBtn" class="btn btn-danger" aria-label="Eliminar todas las tareas">
+                    Eliminar Todo
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <p>💪 Recuerda: pequeños pasos, grandes cambios en tu bienestar</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
